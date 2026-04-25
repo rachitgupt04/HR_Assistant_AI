@@ -91,10 +91,8 @@ def predict_resume_category(text):
 
 def run_resume_classifier():
     """Main function to run the Streamlit app for multiple resumes."""
-    # ❌ Removed st.set_page_config (must be in main_app.py only)
-
-    st.title("Resume Quality Classifier")
-    st.markdown("Upload one or more resumes (PDF, DOCX, or TXT format) to classify their TYPE.")
+    st.subheader("📄 Resume Quality Classifier")
+    st.caption("Upload one or more resumes (PDF, DOCX, or TXT) to detect the most likely role category.")
 
     uploaded_files = st.file_uploader("Upload Resumes", type=["pdf", "docx", "txt"], accept_multiple_files=True)
 
@@ -122,7 +120,7 @@ def run_resume_classifier():
 
         if results:
             st.divider()
-            st.subheader("📊 Summary of Predictions")
+            st.subheader("📊 Prediction Summary")
             df_results = pd.DataFrame(results)
             st.dataframe(df_results)
 

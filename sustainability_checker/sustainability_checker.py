@@ -110,8 +110,8 @@ def predict_sustainability_score(text, category):
 # === Main UI ===
 def run_sustainability_checker():
     _, _, ohe = load_model_files()
-    st.title("🌿 Resume Sustainability Score Predictor")
-    st.markdown("Upload resumes (PDF, DOCX, or TXT) and select job categories to get scores.")
+    st.subheader("🌿 Resume Sustainability Score Predictor")
+    st.caption("Upload resumes and choose a job category to estimate sustainability score.")
 
     uploaded_files = st.file_uploader("Upload Resumes", type=["pdf", "docx", "txt"], accept_multiple_files=True)
 

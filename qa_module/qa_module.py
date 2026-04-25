@@ -21,8 +21,8 @@ def run_qa_module():
         return filtered.sample(n=min(n, len(filtered))) if not filtered.empty else None
 
     # Streamlit UI
-    st.title("💬 Interview Questions & Answers by Role")
-    st.markdown("Select a job role to view relevant interview Q&A.")
+    st.subheader("💬 Interview Questions & Answers by Role")
+    st.caption("Pick a role and instantly explore curated practice Q&A.")
 
     # Role selector
     roles = sorted(data['role'].unique())
